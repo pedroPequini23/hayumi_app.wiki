@@ -2,7 +2,7 @@
 - Tela inicial do aplicativo.  
 - Contém campos básicos para **login** e **senha**.  
 - Inclui verificações para garantir que os campos estejam preenchidos corretamente.  
-- **Nota:** Atualmente, o app não está conectado a um banco de dados.  
+- **Nota:** Atualmente, o app não está conectado a um banco de dados, e tela de login, ela é dinamica, porque o usuario pode interagir com ela, informando email e senha que são armazenados em variáveis. 
 
   ![WhatsApp Image 2024-12-01 at 20 04 17 (4)](https://github.com/user-attachments/assets/ee52b3d2-04c5-440f-814a-b5a44b6cc131)   
 
